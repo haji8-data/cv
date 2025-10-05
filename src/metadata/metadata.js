@@ -17,33 +17,21 @@ module.exports = {
     ['ElasticSearch', '+++'],
     ['AWS', '++'],
     ['Firehose', '+++'],
-    ['QuickSight', '+++'],
-    
     
     ['flask', '++'],
     ['React', '+'],
     ['graphql', '++'],
-    ['', ''],
-    ['Athena', '+++'],
-    ['SageMaker', '+++'],
-    
-    ['django', '++'],
-    ['Vue.js', '++'],
-    ['', ''],
     ['GCP', '+'],
-    ['', ''],
-    ['', ''],
+    ['Athena', '+++'],
     
     ['Hadoop', '++'],
     ['hive', '++'],
-    ['impala', '++'],
     ['Mysql', '+++'],
     ['MongoDB', '++'],
     ['postgrsql', '++'],
     
     ['Kafka', '++'],
     ['airflow', '++'],
-    ['Flume', '++'],
     ['pyflink', '++']
     
     
